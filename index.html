@@ -152,9 +152,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .nav{position:sticky;top:0;z-index:50;background:rgba(28,27,24,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-soft)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--pad)}
 .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
-.brand .logo{font-family:var(--serif);font-size:19px;letter-spacing:.02em}
-.brand .logo b{font-weight:600}
-.brand .logo span{font-weight:400;color:var(--cream-70)}
+.brand .logo{display:block;width:120px;height:auto}
 .brand .est{font-family:var(--mono);font-size:9px;letter-spacing:.15em;color:var(--cream-50);border:1px solid var(--hair);padding:3px 6px;white-space:nowrap}
 .nav-meta{display:flex;align-items:center;gap:26px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--cream-70)}
 .nav-meta .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:middle;animation:pulse 2.4s infinite}
@@ -327,9 +325,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 /* ============ FOOTER ============ */
 .footer{padding-block:clamp(50px,6vw,72px)}
 .foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:36px}
-.foot-brand .logo{font-family:var(--serif);font-size:24px}
-.foot-brand .logo b{font-weight:600}
-.foot-brand .logo span{color:var(--cream-70)}
+.foot-brand .logo{display:block;width:160px;height:auto}
 .foot-brand p{margin-top:16px;color:var(--cream-50);font-size:13.5px;max-width:34ch;line-height:1.6}
 .foot-brand .loc{margin-top:16px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--gold)}
 .foot-col h4{font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--cream-38);text-transform:uppercase;margin-bottom:18px}
@@ -401,7 +397,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 <header class="nav">
   <div class="nav-inner">
     <a class="brand" href="#top" aria-label="Pena Studio home">
-      <span class="logo"><b>PENA</b> <span>STUDIO</span></span>
+      <img class="logo" src="assets/pena-studio-wordmark-red.png" alt="">
       <span class="est">EST. 2025</span>
     </a>
     <nav class="nav-meta" aria-label="Studio status">
@@ -569,7 +565,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
   <footer class="footer wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <div class="logo"><b>PENA</b> <span>STUDIO</span></div>
+        <img class="logo" src="assets/pena-studio-wordmark-red.png" alt="Pena Studio">
         <p data-i18n="footer.tagline">A creative production house in Belgrade — turning ideas into real digital products.</p>
         <div class="loc">BELGRADE, SERBIA · EST. 2025</div>
       </div>
